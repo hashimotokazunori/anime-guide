@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18",
+"generated": "2026-12-20",
 "videos": [
 {
 "id": "1b0mv24Qkfw",
@@ -230,6 +230,16 @@
 "pub": "2026-12-16",
 "min": 25,
 "pid": "be31dfc73b"
+},
+{
+"id": "zmnRBUpw68I",
+"t": "【劇場公開記念】『新世紀GPXサイバーフォーミュラ』TVシリーズ第１話 期間限定配信",
+"w": "新世紀GPXサイバーフォーミュラ",
+"ch": "サンライズ  SUNRISE Official ",
+"chid": "UCmDLyFjSutfb1MK7F6cMVSA",
+"pub": "2026-12-15",
+"min": 24,
+"pid": "56fb5547a0"
 },
 {
 "id": "OMb8QTuhVf4",
@@ -502,16 +512,6 @@
 "pid": "35c6fae5af"
 },
 {
-"id": "CEqCPze9rAI",
-"t": "【期間限定】TVアニメ『デジモンセイバーズ』第2話「燃えろ怒りのデジソウル　闇にひそむフライモン」",
-"w": "デジモンセイバーズ",
-"ch": "デジモン公式チャンネル",
-"chid": "UCfmuCsJEmscQ483p5Op0w6A",
-"pub": "2026-12-14",
-"min": 24,
-"pid": "0e3aeb31c0"
-},
-{
 "id": "y5gE6ben8QE",
 "t": "【期間限定】TVアニメ『デジモンセイバーズ』第1話「俺が大だ！コカトリモン襲来」",
 "w": "デジモンセイバーズ",
@@ -542,16 +542,6 @@
 "pid": "9bd9259530"
 },
 {
-"id": "l_u4Jwr7fmE",
-"t": "【毎日かあさん】第5話「バザーは大変」「どとーの保育園」「もうしません」「てのひら」｜期間限定・毎日配信｜テレ東アニメAllUp【公式】",
-"w": "毎日かあさん",
-"ch": "テレ東アニメ",
-"chid": "UC0OXPEQRKArB_EVyFMwDbAQ",
-"pub": "2026-12-12",
-"min": 21,
-"pid": "3fdacf9ea6"
-},
-{
 "id": "F_O2Tw8GP44",
 "t": "【第144話】 暗躍するY 【BEYBLADE X】 ベイキングダム編",
 "w": "BEYBLADE X ベイキングダム編",
@@ -570,16 +560,6 @@
 "pub": "2026-12-11",
 "min": 26,
 "pid": "e25ebe2d6e"
-},
-{
-"id": "ioyjxMUP1ds",
-"t": "【公式】アニメ「ポケットモンスター」第161話 「夢見るメタモンパラダイス」-期間限定配信-",
-"w": "ポケットモンスター",
-"ch": "テレ東アニメKids",
-"chid": "UCuhWqrSSm2WgXaq5cs6o0LA",
-"pub": "2026-12-11",
-"min": 25,
-"pid": "af949e304c"
 },
 {
 "id": "Cl2JTfCE-aM",
@@ -992,6 +972,16 @@
 "pid": "6cbf3e1c4f"
 },
 {
+"id": "xitbrixVZ5w",
+"t": "【２週間限定】「伝説巨神イデオン」第33話〔サンチャン〕",
+"w": "伝説巨神イデオン",
+"ch": "サンライズ  SUNRISE Official ",
+"chid": "UCmDLyFjSutfb1MK7F6cMVSA",
+"pub": "2026-12-03",
+"min": 25,
+"pid": "6a445e2400"
+},
+{
 "id": "2AisuSYWZ5g",
 "t": "【２週間限定】「超魔神英雄伝ワタル」第20話〔サンチャン〕",
 "w": "超魔神英雄伝ワタル",
@@ -1272,14 +1262,14 @@
 "pid": "3db81683eb"
 },
 {
-"id": "h-v5I4hFCMA",
-"t": "【２週間限定】「伝説巨神イデオン」第31話〔サンチャン〕",
-"w": "伝説巨神イデオン",
-"ch": "サンライズ  SUNRISE Official ",
-"chid": "UCmDLyFjSutfb1MK7F6cMVSA",
+"id": "Y_l8d6qHi6Y",
+"t": "【公式アニメ】爆走兄弟レッツ&ゴー!!WGP　第7話「ビクトリーズの危機！新監督たまみ先生？！」第8話「番外対決 豪VSエッジ」",
+"w": "ビクトリーズの危機！新監督たまみ先生？！",
+"ch": "ShoProアニメチャンネル",
+"chid": "UC-cXutYzvqARF5wNKx1KCNA",
 "pub": "2026-11-20",
-"min": 25,
-"pid": "6a445e2400"
+"min": 47,
+"pid": ""
 },
 {
 "id": "hEMReG34m18",
@@ -1302,126 +1292,6 @@
 "pid": "77699e428c"
 },
 {
-"id": "6qoHGZf37W4",
-"t": "【公式】「タブー・タトゥー」第9話「過去」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "D1yoxVOZnuo",
-"t": "【公式】「タブー・タトゥー」第12話「決戦」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "SbXeRdrg-3w",
-"t": "【公式】「タブー・タトゥー」第5話「奪還」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "Z7LOf3Beyiw",
-"t": "【公式】「タブー・タトゥー」第8話「創造者」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "ae9vBVQC2vY",
-"t": "【公式】「タブー・タトゥー」第2話「急襲」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "e-t-xk59oLQ",
-"t": "【公式】「タブー・タトゥー」第4話「距離」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "jImtqo9HngU",
-"t": "【公式】「タブー・タトゥー」第6話「再会」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "kLkW6EhExBE",
-"t": "【公式】「タブー・タトゥー」第3話「同病相憐」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "lp2K5CpgnLA",
-"t": "【公式】「タブー・タトゥー」第7話「嵐」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "qGdv3PO-zqw",
-"t": "【公式】「タブー・タトゥー」第1話「呪紋」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "rE2ECxFXok4",
-"t": "【公式】「タブー・タトゥー」第11話「掌上」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
-"id": "y3G3raLoKmE",
-"t": "【公式】「タブー・タトゥー」第10話「挑戦状」期間限定本編配信",
-"w": "タブー・タトゥー",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-20",
-"min": 24,
-"pid": "f86d949e99"
-},
-{
 "id": "9QKRd0GJw7s",
 "t": "【公式アニメ】爆走兄弟レッツ&ゴー!!WGP　第3話「GPマシン完成！リーダーはだれ？」第4話「驚異のチームプレー！氷原から来た銀狐」",
 "w": "GPマシン完成！リーダーはだれ？",
@@ -1429,16 +1299,6 @@
 "chid": "UC-cXutYzvqARF5wNKx1KCNA",
 "pub": "2026-11-19",
 "min": 47,
-"pid": ""
-},
-{
-"id": "w7b7GnTOl6o",
-"t": "【公式】「クッキングパパ」エピソード76「秋の日は夫婦でデート」期間限定本編配信",
-"w": "クッキングパパ",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-19",
-"min": 23,
 "pid": ""
 },
 {
@@ -1490,6 +1350,16 @@
 "pub": "2026-11-13",
 "min": 25,
 "pid": "77699e428c"
+},
+{
+"id": "ITOKw24cvGQ",
+"t": "【公式アニメ】わがまま☆フェアリー ミルモでポン！　第57話「リルムという名の花」00:24:40　第58話「ミルモとムルモの兄弟船」",
+"w": "リルムという名の花",
+"ch": "ShoProアニメチャンネル",
+"chid": "UC-cXutYzvqARF5wNKx1KCNA",
+"pub": "2026-11-12",
+"min": 49,
+"pid": ""
 },
 {
 "id": "SVjGGOC7z20",
