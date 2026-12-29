@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-26",
+"generated": "2026-12-28",
 "videos": [
 {
 "id": "NROM-zbfjZo",
@@ -342,16 +342,6 @@
 "pid": "8ff53d0d2b"
 },
 {
-"id": "sptG_P303fI",
-"t": "【毎日かあさん】第7話「じいちゃん」「基本です」「しゅき」「ばっしん」｜期間限定・毎日配信｜テレ東アニメAllUp【公式】",
-"w": "毎日かあさん",
-"ch": "テレ東アニメ",
-"chid": "UC0OXPEQRKArB_EVyFMwDbAQ",
-"pub": "2026-12-20",
-"min": 21,
-"pid": "3fdacf9ea6"
-},
-{
 "id": "Mz2K1q7RPjs",
 "t": "新テニスの王子様 U-17 WORLD CUP SEMIFINAL 第6話「零感のテニス」｜期間限定配信・テレ東アニメ【公式】",
 "w": "新テニスの王子様 U-17 WORLD CUP SEMIFINAL",
@@ -369,26 +359,6 @@
 "chid": "UC0OXPEQRKArB_EVyFMwDbAQ",
 "pub": "2026-12-19",
 "min": 25,
-"pid": "6d5412da36"
-},
-{
-"id": "MygAQ_TrJQw",
-"t": "新テニスの王子様 U-17 WORLD CUP SEMIFINAL 第5話「手塚vs幸村」｜期間限定配信・テレ東アニメ【公式】",
-"w": "新テニスの王子様 U-17 WORLD CUP SEMIFINAL",
-"ch": "テレ東アニメ",
-"chid": "UC0OXPEQRKArB_EVyFMwDbAQ",
-"pub": "2026-12-19",
-"min": 24,
-"pid": "60a90ffbfa"
-},
-{
-"id": "g3OenFpcos0",
-"t": "テニスの王子様 第25話「青学最強の男＜前編＞」｜期間限定配信・テレ東アニメ【公式】",
-"w": "テニスの王子様",
-"ch": "テレ東アニメ",
-"chid": "UC0OXPEQRKArB_EVyFMwDbAQ",
-"pub": "2026-12-19",
-"min": 22,
 "pid": "6d5412da36"
 },
 {
@@ -842,6 +812,16 @@
 "pid": "6cbf3e1c4f"
 },
 {
+"id": "q7FtdyYtfiI",
+"t": "【２週間限定】「伝説巨神イデオン」第34話〔サンチャン〕",
+"w": "伝説巨神イデオン",
+"ch": "サンライズ  SUNRISE Official ",
+"chid": "UCmDLyFjSutfb1MK7F6cMVSA",
+"pub": "2026-12-14",
+"min": 25,
+"pid": "6a445e2400"
+},
+{
 "id": "wJ6jLgfw2LY",
 "t": "【２週間限定】「超魔神英雄伝ワタル」第21話〔サンチャン〕",
 "w": "超魔神英雄伝ワタル",
@@ -870,16 +850,6 @@
 "pub": "2026-12-14",
 "min": 24,
 "pid": "0e3aeb31c0"
-},
-{
-"id": "o_EYFXYRRpQ",
-"t": "【公式アニメ】聖闘士星矢　第83話「妖しの竪琴！瞬を誘う死の序曲」第84話「死の宣告！ストリンガー葬送曲」",
-"w": "聖闘士星矢",
-"ch": "ジャンプチャンネル",
-"chid": "UC47AYUs8AVU1QsT5LhpXjaw",
-"pub": "2026-12-13",
-"min": 48,
-"pid": "8ff53d0d2b"
 },
 {
 "id": "F_O2Tw8GP44",
@@ -1262,16 +1232,6 @@
 "pid": "eb27b15d62"
 },
 {
-"id": "fJodtMsv88U",
-"t": "【２週間限定】「伝説巨神イデオン」第32話〔サンチャン〕",
-"w": "伝説巨神イデオン",
-"ch": "サンライズ  SUNRISE Official ",
-"chid": "UCmDLyFjSutfb1MK7F6cMVSA",
-"pub": "2026-11-30",
-"min": 25,
-"pid": "6a445e2400"
-},
-{
 "id": "jmuN63RCGqY",
 "t": "【第142話】 王立ベイアカデミー 【BEYBLADE X】 ベイキングダム編",
 "w": "BEYBLADE X ベイキングダム編",
@@ -1280,66 +1240,6 @@
 "pub": "2026-11-27",
 "min": 25,
 "pid": "77699e428c"
-},
-{
-"id": "5L-EJD4-31k",
-"t": "【公式】「capeta」第10話「タイムアタック！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "7xPGza5KsIs",
-"t": "【公式】「capeta」第7話「エントリー！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "AeQ5nyS3QnY",
-"t": "【公式】「capeta」第8話「クラッシュ！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "GfZ_Xh4fGxQ",
-"t": "【公式】「capeta」第3話「初めてのサーキット！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "LB4VJ8qc7ao",
-"t": "【公式】「capeta」第1話「リミッターをはずせ！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "L_TVCkQ0yXk",
-"t": "【公式】「capeta」第11話「スタート！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
 },
 {
 "id": "WM4LhDMYupQ",
@@ -1352,86 +1252,6 @@
 "pid": "77fdfcd8be"
 },
 {
-"id": "WXF720TeH2c",
-"t": "【公式】「capeta」第5話「ライバル！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "XdGla0Iq9LY",
-"t": "【公式】「capeta」第2話「オレのカート！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "cHTiQZTMrng",
-"t": "【公式】「capeta」第12話「バトル！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "mQzJ5W2PP2M",
-"t": "【公式】「capeta」第4話「フルスロットル！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "tbpthBSModw",
-"t": "【公式】「capeta」第14話「ウィナー！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "wnKIT7cRt58",
-"t": "【公式】「capeta」第13話「チームオーダー！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "y8R3jqWwvnc",
-"t": "【公式】「capeta」第6話「チーム・カペタ！」期間限定本編配信",
-"w": "capeta",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-27",
-"min": 23,
-"pid": "77fdfcd8be"
-},
-{
-"id": "pUYShj9EFCs",
-"t": "【公式】「クッキングパパ」エピソード125「田中兄ちゃんの婚約！？」期間限定本編配信",
-"w": "クッキングパパ",
-"ch": "アニメタイムズ公式 / Anime Times Official",
-"chid": "UC9iC5kXiHNJCCDjEi1lD3UA",
-"pub": "2026-11-26",
-"min": 23,
-"pid": ""
-},
-{
 "id": "wKZOwtakVMo",
 "t": "【もっと！】第36話〜第40話「ともだちンち」ほか | あたしンち",
 "w": "あたしンち",
@@ -1440,6 +1260,16 @@
 "pub": "2026-11-26",
 "min": 40,
 "pid": "eb27b15d62"
+},
+{
+"id": "YqByDQdAg0k",
+"t": "【公式アニメ】爆走兄弟レッツ&ゴー!!WGP　第9話「謎の覆面レーサー俺達カッ飛びブッちぎり」第10話「二郎丸参戦！アストロドームの戦い」",
+"w": "謎の覆面レーサー俺達カッ飛びブッちぎり",
+"ch": "ShoProアニメチャンネル",
+"chid": "UC-cXutYzvqARF5wNKx1KCNA",
+"pub": "2026-11-25",
+"min": 47,
+"pid": ""
 },
 {
 "id": "9JRzMOMnHXM",
@@ -1462,16 +1292,6 @@
 "pid": ""
 },
 {
-"id": "hEMReG34m18",
-"t": "【公式アニメ】爆走兄弟レッツ&ゴー!!WGP　第5話「打倒！バックブレーダー 猛特訓を乗り切れ」第6話「激走！GPクロス ４位をねらえ！」",
-"w": "打倒！バックブレーダー 猛特訓を乗り切れ",
-"ch": "ShoProアニメチャンネル",
-"chid": "UC-cXutYzvqARF5wNKx1KCNA",
-"pub": "2026-11-20",
-"min": 47,
-"pid": ""
-},
-{
 "id": "H734Lq5EZEM",
 "t": "【第141話】 未練を断つ斧 【BEYBLADE X】 ベイキングダム編",
 "w": "BEYBLADE X ベイキングダム編",
@@ -1480,16 +1300,6 @@
 "pub": "2026-11-20",
 "min": 25,
 "pid": "77699e428c"
-},
-{
-"id": "9QKRd0GJw7s",
-"t": "【公式アニメ】爆走兄弟レッツ&ゴー!!WGP　第3話「GPマシン完成！リーダーはだれ？」第4話「驚異のチームプレー！氷原から来た銀狐」",
-"w": "GPマシン完成！リーダーはだれ？",
-"ch": "ShoProアニメチャンネル",
-"chid": "UC-cXutYzvqARF5wNKx1KCNA",
-"pub": "2026-11-19",
-"min": 47,
-"pid": ""
 },
 {
 "id": "8ZOUIv91ars",
@@ -1560,26 +1370,6 @@
 "pub": "2026-11-12",
 "min": 41,
 "pid": "eb27b15d62"
-},
-{
-"id": "GobcHwjf4pc",
-"t": "【公式アニメ】わがまま☆フェアリー ミルモでポン！　第55話「日高さんの弟？」第56話「お菓子なおはなし」",
-"w": "日高さんの弟？",
-"ch": "ShoProアニメチャンネル",
-"chid": "UC-cXutYzvqARF5wNKx1KCNA",
-"pub": "2026-11-11",
-"min": 49,
-"pid": ""
-},
-{
-"id": "NIr28_knDMY",
-"t": "【公式アニメ】わがまま☆フェアリー ミルモでポン！　第53話「マラカス、こわしちまった！？」第54話「ふしぎ転校生・沙織」",
-"w": "マラカス、こわしちまった！？",
-"ch": "ShoProアニメチャンネル",
-"chid": "UC-cXutYzvqARF5wNKx1KCNA",
-"pub": "2026-11-11",
-"min": 49,
-"pid": ""
 },
 {
 "id": "1-iOK-Csl8k",
